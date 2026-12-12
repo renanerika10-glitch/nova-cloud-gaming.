@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080912">
+<title>NOVA CLOUD GAMING</title>
+<style>
+:root{--bg:#080912;--panel:#111426;--panel2:#171c32;--purple:#8b5cf6;--cyan:#42e8ff;--text:#f4f5ff;--muted:#a4a9c4;--line:#292e49}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% -10%,#30205e 0,transparent 38%),var(--bg);color:var(--text);font-family:Inter,system-ui,Arial,sans-serif}
+button,input{font:inherit}button{cursor:pointer}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#080912df;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:900;letter-spacing:.7px}.brand span{color:var(--cyan)}.navlinks{display:flex;gap:22px}.navlinks a{color:var(--muted);text-decoration:none;font-size:14px}.navlinks a:hover{color:white}
+.btn{border:0;border-radius:12px;padding:12px 17px;font-weight:800;color:white;background:linear-gradient(110deg,var(--purple),#5b45d6);box-shadow:0 8px 28px #7549ff30}.btn.secondary{background:#1a2037;border:1px solid #353c60;box-shadow:none}.btn.small{padding:9px 13px;font-size:13px}
+.hero{padding:76px 0 55px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:34px}.eyebrow{color:var(--cyan);font-size:12px;letter-spacing:2px;font-weight:900}.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.02;margin:14px 0}.hero h1 em{font-style:normal;color:var(--cyan);text-shadow:0 0 25px #42e8ff50}.hero p{color:var(--muted);line-height:1.7;max-width:560px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.visual{min-height:300px;border:1px solid #3a3568;border-radius:26px;background:linear-gradient(145deg,#20183d,#11172b 65%,#102c3b);display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:0 20px 80px #6039bb20}.orb{width:190px;height:190px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#a7f7ff,#7654ff 42%,#1b1740 72%);box-shadow:0 0 45px #7b61ff90,0 0 100px #42e8ff35;display:grid;place-items:center;font-size:66px}.visual:before,.visual:after{content:"";position:absolute;width:340px;height:340px;border:1px solid #a18bff50;border-radius:50%;transform:rotateX(70deg)}.visual:after{width:430px;height:430px}.visual-label{position:absolute;bottom:18px;color:#d8d5ff;font-size:12px;letter-spacing:2px}
+section{padding:36px 0 52px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:20px}.section-head h2{margin:0;font-size:27px}.section-head p{margin:7px 0 0;color:var(--muted);font-size:14px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;overflow:hidden}.game-art{height:135px;display:grid;place-items:center;font-size:48px;background:linear-gradient(135deg,#282052,#123747)}.game-art.blue{background:linear-gradient(135deg,#142f55,#17213e)}.game-art.pink{background:linear-gradient(135deg,#4a204c,#272047)}.game-info{padding:17px}.game-info h3{margin:0 0 7px}.game-info p{color:var(--muted);font-size:13px;line-height:1.5;min-height:39px}.tag{display:inline-block;font-size:11px;color:var(--cyan);background:#16313d;padding:5px 8px;border-radius:7px;margin-bottom:10px}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.feature{padding:20px;border-radius:17px;background:#111426;border:1px solid var(--line)}.feature b{display:block;margin:10px 0 6px}.feature p{color:var(--muted);font-size:13px;line-height:1.6;margin:0}.ico{font-size:25px}
+.notice{border:1px solid #6653a5;background:#19152d;padding:17px;border-radius:14px;color:#d9d2ff;line-height:1.6;font-size:13px}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:12px;line-height:1.7}
+.modal{position:fixed;inset:0;background:#000b;display:none;place-items:center;padding:18px;z-index:20}.modal.show{display:grid}.dialog{width:min(440px,100%);background:#12162a;border:1px solid #41466a;border-radius:20px;padding:24px;box-shadow:0 20px 80px #0009}.dialog h2{margin-top:0}.dialog p{color:var(--muted);line-height:1.6;font-size:14px}.dialog input{width:100%;padding:13px;border-radius:10px;border:1px solid #3a4161;background:#090d1c;color:white;margin:8px 0 14px}.close{float:right;background:none;border:0;color:white;font-size:23px}
+@media(max-width:760px){.navlinks{display:none}.hero{grid-template-columns:1fr;padding-top:52px}.visual{min-height:230px}.grid,.feature-grid{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}.hero h1{font-size:44px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <div class="brand">NOVA <span>CLOUD</span> GAMING</div>
+  <nav class="navlinks"><a href="#jogos">Jogos</a><a href="#recursos">Recursos</a><a href="#sobre">Sobre</a></nav>
+  <button class="btn small" onclick="openModal('login')">Entrar</button>
+</div></header>
+<main>
+<div class="wrap">
+  <section class="hero">
+    <div><div class="eyebrow">SUA PRÓXIMA PARTIDA COMEÇA AQUI</div>
+      <h1>Jogue além dos limites.<br><em>Na nuvem.</em></h1>
+      <p>Uma nova central para descobrir jogos e, futuramente, acessar computadores gamer virtuais. Entre, explore a biblioteca e acompanhe a evolução da NOVA.</p>
+      <div class="actions"><a class="btn" href="#jogos" style="text-decoration:none">Explorar jogos</a><button class="btn secondary" onclick="openModal('cloud')">Conhecer o Cloud PC</button></div>
+    </div>
+    <div class="visual"><div class="orb">✦</div><div class="visual-label">NOVA • CLOUD GAMING</div></div>
+  </section>
+  <section id="jogos">
+    <div class="section-head"><div><h2>Biblioteca de jogos</h2><p>Uma prévia do catálogo que poderá fazer parte da plataforma.</p></div><span class="tag">CATÁLOGO DEMONSTRATIVO</span></div>
+    <div class="grid">
+      <article class="card"><div class="game-art">🏎️</div><div class="game-info"><span class="tag">CORRIDA</span><h3>Velocidade máxima</h3><p>Jogos de corrida e direção para quem gosta de acelerar.</p><button class="btn small" onclick="showInfo('Este cartão é uma demonstração. Nenhum jogo está sendo executado ou transmitido ainda.')">Ver detalhes</button></div></article>
+      <article class="card"><div class="game-art blue">🛡️</div><div class="game-info"><span class="tag">AVENTURA</span><h3>Mundos de aventura</h3><p>Explore mundos, complete missões e descubra novas histórias.</p><button class="btn small" onclick="showInfo('Este cartão é uma demonstração. Nenhum jogo está sendo executado ou transmitido ainda.')">Ver detalhes</button></div></article>
+      <article class="card"><div class="game-art pink">🎮</div><div class="game-info"><span class="tag">AÇÃO</span><h3>Zona de ação</h3><p>Uma área para reunir experiências de ação e desafios.</p><button class="btn small" onclick="showInfo('Este cartão é uma demonstração. Nenhum jogo está sendo executado ou transmitido ainda.')">Ver detalhes</button></div></article>
+    </div>
+  </section>
+  <section id="recursos">
+    <div class="section-head"><div><h2>O que estamos preparando</h2><p>A estrutura inicial da experiência NOVA.</p></div></div>
+    <div class="feature-grid">
+      <div class="feature"><div class="ico">🖥️</div><b>PC gamer na nuvem</b><p>Planejamento para oferecer desktops virtuais com recursos de GPU por meio de provedores externos.</p></div>
+      <div class="feature"><div class="ico">🕹️</div><b>Biblioteca central</b><p>Um lugar para organizar jogos, categorias e informações de acesso.</p></div>
+      <div class="feature"><div class="ico">📱</div><b>Acesso multiplataforma</b><p>Site adaptado para celular, tablet e computador.</p></div>
+    </div>
+  </section>
+  <section id="sobre"><div class="notice"><b>Transparência do projeto</b><br>Esta é a primeira versão visual da NOVA CLOUD GAMING. O login é apenas demonstrativo, o catálogo não inicia jogos e o Cloud PC ainda não está conectado a servidores. Para oferecer streaming real, será necessário contratar infraestrutura compatível e configurar sessões, segurança e licenças dos jogos.</div></section>
+</div>
+</main>
+<footer><div class="wrap">© 2026 NOVA CLOUD GAMING · Projeto em desenvolvimento.<br>Não afiliado aos fabricantes ou publicadoras dos jogos.</div></footer>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="dialog"><button class="close" aria-label="Fechar" onclick="closeModal()">×</button><h2 id="modalTitle">NOVA CLOUD GAMING</h2><div id="modalBody"></div></div></div>
+<script>
+function openModal(type){
+ const title=document.getElementById('modalTitle'),body=document.getElementById('modalBody');
+ if(type==='login'){title.textContent='Acesso NOVA';body.innerHTML='<p>O sistema de contas será conectado em uma próxima etapa. Esta tela ainda não cria nem autentica usuários.</p><label for="email">E-mail</label><input id="email" type="email" placeholder="seu@email.com" autocomplete="email"><button class="btn" onclick="showInfo(\\'Cadastro demonstrativo. A autenticação ainda não foi ativada.\\')">Continuar</button>';}
+ else{title.textContent='NOVA Cloud PC';body.innerHTML='<p>O Cloud PC está em planejamento. Ainda não há um computador virtual conectado, portanto nenhum jogo pode ser iniciado por aqui.</p><p>Próxima etapa: integrar um provedor de GPU na nuvem e criar um sistema seguro de sessões.</p><button class="btn" onclick="closeModal()">Entendi</button>';}
+ document.getElementById('modal').classList.add('show');
+}
+function closeModal(){document.getElementById('modal').classList.remove('show')}
+function showInfo(message){document.getElementById('modalTitle').textContent='Aviso';document.getElementById('modalBody').innerHTML='<p>'+message+'</p><button class="btn" onclick="closeModal()">Fechar</button>';document.getElementById('modal').classList.add('show')}
+document.getElementById('modal').addEventListener('click',e=>{if(e.target.id==='modal')closeModal()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+</script>
+</body>
+</html>

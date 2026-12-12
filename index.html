@@ -11,14 +11,14 @@
 button,input{font:inherit}button{cursor:pointer}.wrap{width:min(1120px,92%);margin:auto}
 header{position:sticky;top:0;z-index:10;background:#080912df;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:900;letter-spacing:.7px}.brand span{color:var(--cyan)}.navlinks{display:flex;gap:22px}.navlinks a{color:var(--muted);text-decoration:none;font-size:14px}.navlinks a:hover{color:white}
-.btn{border:0;border-radius:12px;padding:12px 17px;font-weight:800;color:white;background:linear-gradient(110deg,var(--purple),#5b45d6);box-shadow:0 8px 28px #7549ff30}.btn.secondary{background:#1a2037;border:1px solid #353c60;box-shadow:none}.btn.small{padding:9px 13px;font-size:13px}
+.btn{border:0;border-radius:12px;padding:12px 17px;font-weight:800;color:white;background:linear-gradient(110deg,var(--purple),#5b45d6);box-shadow:0 8px 28px #7549ff30}.btn.secondary{background:#1a2037;border:1px solid #353c60;box-shadow:none}.btn.small{padding:9px 13px;font-size:13px}.btn:disabled{opacity:.55;cursor:not-allowed}
 .hero{padding:76px 0 55px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:34px}.eyebrow{color:var(--cyan);font-size:12px;letter-spacing:2px;font-weight:900}.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.02;margin:14px 0}.hero h1 em{font-style:normal;color:var(--cyan);text-shadow:0 0 25px #42e8ff50}.hero p{color:var(--muted);line-height:1.7;max-width:560px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
 .visual{min-height:300px;border:1px solid #3a3568;border-radius:26px;background:linear-gradient(145deg,#20183d,#11172b 65%,#102c3b);display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:0 20px 80px #6039bb20}.orb{width:190px;height:190px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#a7f7ff,#7654ff 42%,#1b1740 72%);box-shadow:0 0 45px #7b61ff90,0 0 100px #42e8ff35;display:grid;place-items:center;font-size:66px}.visual:before,.visual:after{content:"";position:absolute;width:340px;height:340px;border:1px solid #a18bff50;border-radius:50%;transform:rotateX(70deg)}.visual:after{width:430px;height:430px}.visual-label{position:absolute;bottom:18px;color:#d8d5ff;font-size:12px;letter-spacing:2px}
 section{padding:36px 0 52px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:20px}.section-head h2{margin:0;font-size:27px}.section-head p{margin:7px 0 0;color:var(--muted);font-size:14px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;overflow:hidden}.game-art{height:135px;display:grid;place-items:center;font-size:48px;background:linear-gradient(135deg,#282052,#123747)}.game-art.blue{background:linear-gradient(135deg,#142f55,#17213e)}.game-art.pink{background:linear-gradient(135deg,#4a204c,#272047)}.game-info{padding:17px}.game-info h3{margin:0 0 7px}.game-info p{color:var(--muted);font-size:13px;line-height:1.5;min-height:39px}.tag{display:inline-block;font-size:11px;color:var(--cyan);background:#16313d;padding:5px 8px;border-radius:7px;margin-bottom:10px}
 .feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.feature{padding:20px;border-radius:17px;background:#111426;border:1px solid var(--line)}.feature b{display:block;margin:10px 0 6px}.feature p{color:var(--muted);font-size:13px;line-height:1.6;margin:0}.ico{font-size:25px}
 .notice{border:1px solid #6653a5;background:#19152d;padding:17px;border-radius:14px;color:#d9d2ff;line-height:1.6;font-size:13px}
 footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:12px;line-height:1.7}
-.modal{position:fixed;inset:0;background:#000b;display:none;place-items:center;padding:18px;z-index:20}.modal.show{display:grid}.dialog{width:min(440px,100%);background:#12162a;border:1px solid #41466a;border-radius:20px;padding:24px;box-shadow:0 20px 80px #0009}.dialog h2{margin-top:0}.dialog p{color:var(--muted);line-height:1.6;font-size:14px}.dialog input{width:100%;padding:13px;border-radius:10px;border:1px solid #3a4161;background:#090d1c;color:white;margin:8px 0 14px}.close{float:right;background:none;border:0;color:white;font-size:23px}
+.modal{position:fixed;inset:0;background:#000b;display:none;place-items:center;padding:18px;z-index:20}.modal.show{display:grid}.dialog{width:min(440px,100%);max-height:90vh;overflow:auto;background:#12162a;border:1px solid #41466a;border-radius:20px;padding:24px;box-shadow:0 20px 80px #0009}.dialog h2{margin-top:0}.dialog p{color:var(--muted);line-height:1.6;font-size:14px}.dialog input{width:100%;padding:13px;border-radius:10px;border:1px solid #3a4161;background:#090d1c;color:white;margin:7px 0 13px}.dialog label{font-size:13px;color:#d8dcf5}.close{float:right;background:none;border:0;color:white;font-size:23px}.form-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:8px}.status{font-size:13px;line-height:1.5;margin:12px 0;padding:10px;border-radius:9px;background:#1b2037;color:#dce2ff}.status.error{background:#351b2a;color:#ffc6d5}.status.success{background:#143329;color:#b8ffe0}.user-pill{font-size:12px;color:var(--cyan);max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 @media(max-width:760px){.navlinks{display:none}.hero{grid-template-columns:1fr;padding-top:52px}.visual{min-height:230px}.grid,.feature-grid{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}.hero h1{font-size:44px}}
 </style>
 </head>
@@ -26,15 +26,14 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
 <header><div class="wrap nav">
   <div class="brand">NOVA <span>CLOUD</span> GAMING</div>
   <nav class="navlinks"><a href="#jogos">Jogos</a><a href="#recursos">Recursos</a><a href="#sobre">Sobre</a></nav>
-  <button class="btn small" onclick="openModal('login')">Entrar</button>
+  <div style="display:flex;align-items:center;gap:10px"><span id="userPill" class="user-pill" hidden></span><button id="authButton" class="btn small" onclick="openAuth()">Entrar</button></div>
 </div></header>
-<main>
-<div class="wrap">
+<main><div class="wrap">
   <section class="hero">
     <div><div class="eyebrow">SUA PRÓXIMA PARTIDA COMEÇA AQUI</div>
       <h1>Jogue além dos limites.<br><em>Na nuvem.</em></h1>
-      <p>Uma nova central para descobrir jogos e, futuramente, acessar computadores gamer virtuais. Entre, explore a biblioteca e acompanhe a evolução da NOVA.</p>
-      <div class="actions"><a class="btn" href="#jogos" style="text-decoration:none">Explorar jogos</a><button class="btn secondary" onclick="openModal('cloud')">Conhecer o Cloud PC</button></div>
+      <p>Uma nova central para descobrir jogos e, futuramente, acessar computadores gamer virtuais. Crie sua conta para acompanhar a evolução da NOVA.</p>
+      <div class="actions"><a class="btn" href="#jogos" style="text-decoration:none">Explorar jogos</a><button class="btn secondary" onclick="openCloud()">Conhecer o Cloud PC</button></div>
     </div>
     <div class="visual"><div class="orb">✦</div><div class="visual-label">NOVA • CLOUD GAMING</div></div>
   </section>
@@ -54,22 +53,116 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
       <div class="feature"><div class="ico">📱</div><b>Acesso multiplataforma</b><p>Site adaptado para celular, tablet e computador.</p></div>
     </div>
   </section>
-  <section id="sobre"><div class="notice"><b>Transparência do projeto</b><br>Esta é a primeira versão visual da NOVA CLOUD GAMING. O login é apenas demonstrativo, o catálogo não inicia jogos e o Cloud PC ainda não está conectado a servidores. Para oferecer streaming real, será necessário contratar infraestrutura compatível e configurar sessões, segurança e licenças dos jogos.</div></section>
-</div>
-</main>
+  <section id="sobre"><div class="notice"><b>Transparência do projeto</b><br>O cadastro e login agora usam Supabase Auth quando configurados. O catálogo ainda é demonstrativo e o Cloud PC não está conectado a servidores de jogos.</div></section>
+</div></main>
 <footer><div class="wrap">© 2026 NOVA CLOUD GAMING · Projeto em desenvolvimento.<br>Não afiliado aos fabricantes ou publicadoras dos jogos.</div></footer>
-<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="dialog"><button class="close" aria-label="Fechar" onclick="closeModal()">×</button><h2 id="modalTitle">NOVA CLOUD GAMING</h2><div id="modalBody"></div></div></div>
-<script>
-function openModal(type){
- const title=document.getElementById('modalTitle'),body=document.getElementById('modalBody');
- if(type==='login'){title.textContent='Acesso NOVA';body.innerHTML='<p>O sistema de contas será conectado em uma próxima etapa. Esta tela ainda não cria nem autentica usuários.</p><label for="email">E-mail</label><input id="email" type="email" placeholder="seu@email.com" autocomplete="email"><button class="btn" onclick="showInfo(\\'Cadastro demonstrativo. A autenticação ainda não foi ativada.\\')">Continuar</button>';}
- else{title.textContent='NOVA Cloud PC';body.innerHTML='<p>O Cloud PC está em planejamento. Ainda não há um computador virtual conectado, portanto nenhum jogo pode ser iniciado por aqui.</p><p>Próxima etapa: integrar um provedor de GPU na nuvem e criar um sistema seguro de sessões.</p><button class="btn" onclick="closeModal()">Entendi</button>';}
- document.getElementById('modal').classList.add('show');
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+ <div class="dialog"><button class="close" aria-label="Fechar" onclick="closeModal()">×</button><h2 id="modalTitle">Acesso NOVA</h2>
+  <div id="authForms">
+   <p id="authIntro">Entre na sua conta ou crie um cadastro gratuito.</p>
+   <div id="emailGroup"><label for="email">E-mail</label><input id="email" type="email" placeholder="seu@email.com" autocomplete="email"></div>
+   <div id="passwordGroup"><label for="password">Senha</label><input id="password" type="password" placeholder="Mínimo de 6 caracteres" autocomplete="current-password"></div>
+   <div class="form-actions">
+    <button class="btn" id="loginBtn" onclick="signIn()">Entrar</button>
+    <button class="btn secondary" id="signupBtn" onclick="signUp()">Criar conta</button>
+   </div>
+   <p><button class="btn secondary small" onclick="resetPassword()">Esqueci minha senha</button></p>
+   <div id="authMessage" class="status" role="status">Configure o Supabase no código para ativar o login.</div>
+  </div>
+  <div id="accountPanel" hidden><p id="accountText"></p><button class="btn secondary" onclick="signOut()">Sair da conta</button></div>
+ </div>
+</div>
+<script type="module">
+import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
+
+// 1) Crie um projeto no Supabase.
+// 2) Em Project Settings > API, copie Project URL e a chave publishable/anon.
+// 3) Cole os dois valores abaixo. NUNCA use a chave secret/service_role no site.
+const SUPABASE_URL = 'https://wuyfnkndgxivsmiwltzp.supabase.com';
+const SUPABASE_ANON_KEY = 'sb_publishable_Q4IX2gCehYHWy-VDRMyUJw___rNoPYW';
+
+let supabase = null;
+const configured = SUPABASE_URL.startsWith('https://') &&
+  !SUPABASE_URL.includes('COLE_AQUI') && !SUPABASE_ANON_KEY.includes('COLE_AQUI');
+
+if (configured) {
+  supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+  const { data: { session } } = await supabase.auth.getSession();
+  updateAccount(session);
+  supabase.auth.onAuthStateChange((_event, session) => updateAccount(session));
+} else {
+  setMessage('O visual está pronto. Para ativar contas reais, configure a URL e a chave pública do Supabase no código.', 'error');
 }
-function closeModal(){document.getElementById('modal').classList.remove('show')}
-function showInfo(message){document.getElementById('modalTitle').textContent='Aviso';document.getElementById('modalBody').innerHTML='<p>'+message+'</p><button class="btn" onclick="closeModal()">Fechar</button>';document.getElementById('modal').classList.add('show')}
+
+function setMessage(message, type='') {
+  const el=document.getElementById('authMessage');
+  el.textContent=message;el.className='status '+type;
+}
+function updateAccount(session) {
+  const button=document.getElementById('authButton');
+  const pill=document.getElementById('userPill');
+  const panel=document.getElementById('accountPanel');
+  const forms=document.getElementById('authForms');
+  if(session?.user){
+    button.textContent='Minha conta';pill.hidden=false;pill.textContent=session.user.email;
+    forms.hidden=true;panel.hidden=false;
+    document.getElementById('accountText').textContent='Conectado como '+session.user.email;
+  }else{
+    button.textContent='Entrar';pill.hidden=true;forms.hidden=false;panel.hidden=true;
+  }
+}
+window.openAuth=()=>{
+ document.getElementById('modalTitle').textContent='Acesso NOVA';
+ document.getElementById('modal').classList.add('show');
+ if(!supabase)setMessage('Login ainda não ativado. Falta configurar o projeto Supabase no código.','error');
+};
+window.closeModal=()=>document.getElementById('modal').classList.remove('show');
+window.signUp=async()=>{
+ if(!supabase)return setMessage('Configure primeiro o Supabase no código.','error');
+ const email=document.getElementById('email').value.trim(),password=document.getElementById('password').value;
+ if(!email||password.length<6)return setMessage('Informe um e-mail válido e uma senha com pelo menos 6 caracteres.','error');
+ const {data,error}=await supabase.auth.signUp({email,password});
+ if(error)return setMessage(error.message,'error');
+ if(data.session){setMessage('Conta criada e conectada com sucesso!','success');}
+ else{setMessage('Cadastro iniciado! Confira seu e-mail para confirmar a conta antes de entrar.','success');}
+};
+window.signIn=async()=>{
+ if(!supabase)return setMessage('Configure primeiro o Supabase no código.','error');
+ const email=document.getElementById('email').value.trim(),password=document.getElementById('password').value;
+ const {error}=await supabase.auth.signInWithPassword({email,password});
+ if(error)return setMessage('Não foi possível entrar. Confira o e-mail e a senha.','error');
+ setMessage('Login realizado!','success');
+};
+window.resetPassword=async()=>{
+ if(!supabase)return setMessage('Configure primeiro o Supabase no código.','error');
+ const email=document.getElementById('email').value.trim();
+ if(!email)return setMessage('Digite seu e-mail no campo acima para receber o link de recuperação.','error');
+ const {error}=await supabase.auth.resetPasswordForEmail(email,{redirectTo:location.origin+location.pathname});
+ if(error)return setMessage(error.message,'error');
+ setMessage('Se o e-mail estiver cadastrado, você receberá um link de recuperação.','success');
+};
+window.signOut=async()=>{
+ if(!supabase)return;
+ const {error}=await supabase.auth.signOut();
+ if(error)return setMessage('Não foi possível sair. Tente novamente.','error');
+ closeModal();
+};
+window.openCloud=()=>{
+ document.getElementById('modalTitle').textContent='NOVA Cloud PC';
+ document.getElementById('authForms').hidden=true;
+ document.getElementById('accountPanel').hidden=false;
+ document.getElementById('accountText').textContent='O Cloud PC ainda está em planejamento e não está conectado a servidores.';
+ document.getElementById('modal').classList.add('show');
+};
+window.showInfo=(message)=>{
+ document.getElementById('modalTitle').textContent='Aviso';
+ document.getElementById('authForms').hidden=true;
+ document.getElementById('accountPanel').hidden=false;
+ document.getElementById('accountText').textContent=message;
+ document.getElementById('modal').classList.add('show');
+};
 document.getElementById('modal').addEventListener('click',e=>{if(e.target.id==='modal')closeModal()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
 </script>
-</body>
-</html>
+</body></html>
